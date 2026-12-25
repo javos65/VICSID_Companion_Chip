@@ -1,6 +1,7 @@
 # VICSID Companion Chip
 
-Video and audio companion chip for Arduino, built on the Lattice MachXO4 Companion board (LFMXO4-110HC).
+Video and audio companion chip for Arduino (or any small MCUI), built on the Lattice MachXO4 Companion board (LFMXO4-110HC).
+Creates a Video and audio extension streamed to an HDMI TV or Monitor, driven by a small (Arduino0 MCU.
 
 ## Purpose
 
@@ -8,7 +9,7 @@ The FPGA acts as a companion chip in the style of the Commodore VIC-II and SID. 
 
 ![XO4 Companion board with Arduino MKR1000 and DVI adapter](images/XO4_MKR_DVI_picture.jpg)
 
-*Companion board with the Arduino MKR1000 on top and the DVI adapter connected to J7.*
+*Companion board with the Arduino MKR on top and the DVI adapter connected to J7.*
 
 ## Block diagram (design 0x2B)
 
